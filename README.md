@@ -70,26 +70,52 @@ The weighted monthly averages for total and food expenditure agree with the publ
 ## Repository structure
 
 ```text
-├── .github/
-│   ├── scripts/
-│   │   ├── audit_access_database.sh
-│   │   └── reproduce.sh
-│   └── workflows/
-│       └── r-reproducibility.yml
+├── .github/workflows/
+│   └── r-reproducibility.yml
+├── .github/scripts/
+│   ├── audit_access_database.sh
+│   └── reproduce.sh
 ├── code/
 │   ├── Health_Expenditure_Analysis.R
 │   ├── audit_source_data.R
 │   └── validate_reproduction.R
 ├── data/
 │   ├── raw/
-│   ├── raw.sha256
-│   └── README.md
+│   │   ├── 93.rar
+│   │   ├── R93.rar
+│   │   ├── R93P3S06.rds
+│   │   ├── U93.rar
+│   │   └── U93P3S06.rds
+│   ├── README.md
+│   └── raw.sha256
 ├── outputs/
 │   ├── diagnostics/
+│   │   ├── access_linkage.csv
+│   │   ├── baseline_inference_sensitivity.csv
+│   │   ├── che_benchmark_comparison.csv
+│   │   ├── che_construction_diagnostics.csv
+│   │   ├── che_specification_sensitivity.csv
+│   │   ├── input_sha256.txt
+│   │   ├── sample_benchmark_comparison.csv
+│   │   └── subsistence_reference_group_diagnostics.csv
 │   ├── figures/
+│   │   └── figure1_economic_quintile_CHE.png
 │   ├── tables/
+│   │   ├── CHE_final_regression_table.docx
+│   │   ├── CHE_threshold_robustness.docx
+│   │   ├── Table_CHE_by_economic_quintile.csv
+│   │   ├── large_household_model_status.txt
+│   │   ├── large_household_support.csv
+│   │   ├── missing_data_summary.csv
+│   │   ├── model_comparison.docx
+│   │   ├── regression_coefficients.csv
+│   │   ├── regression_results.docx
+│   │   └── summary_statistics.xlsx
 │   └── README.md
+├── .gitattributes
+├── .gitignore
 ├── LICENSE
+├── README.md
 ├── pixi.lock
 └── pixi.toml
 ```
